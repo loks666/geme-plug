@@ -1,0 +1,18 @@
+[
+  "tests/test_client.py::test_connection_becomes_ready_only_after_subscription_acknowledgement",
+  "tests/test_client.py::test_custom_topics",
+  "tests/test_client.py::test_default_topics",
+  "tests/test_client.py::test_explicit_parameters_override_env_file",
+  "tests/test_client.py::test_missing_required_settings",
+  "tests/test_client.py::test_normalize_mac",
+  "tests/test_client.py::test_normalize_mac_rejects_invalid[AABBCCDDEEFF00]",
+  "tests/test_client.py::test_normalize_mac_rejects_invalid[GG:BB:CC:DD:EE:FF]",
+  "tests/test_client.py::test_normalize_mac_rejects_invalid[]",
+  "tests/test_client.py::test_normalize_mac_rejects_invalid[abc]",
+  "tests/test_client.py::test_power_model",
+  "tests/test_client.py::test_process_environment_overrides_env_file",
+  "tests/test_client.py::test_reads_defaults_from_env_file",
+  "tests/test_client.py::test_request_response_flow",
+  "tests/test_client.py::test_status_model",
+  "tests/test_client.py::test_subscription_rejection_does_not_mark_connection_ready"
+]

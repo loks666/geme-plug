@@ -1,0 +1,14 @@
+LICENSE
+README.md
+pyproject.toml
+setup.py
+src/geme_plug/__init__.py
+src/geme_plug/client.py
+src/geme_plug/exceptions.py
+src/geme_plug/models.py
+src/geme_plug.egg-info/PKG-INFO
+src/geme_plug.egg-info/SOURCES.txt
+src/geme_plug.egg-info/dependency_links.txt
+src/geme_plug.egg-info/requires.txt
+src/geme_plug.egg-info/top_level.txt
+tests/test_client.py
